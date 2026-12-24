@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | [启动时的需求](topics/start.md) | 待决策 | Q01、Q02、Q03、Q04、Q05、Q06 | 2026-12-24 |
 | [筛选器选择](topics/trail-filters.md) | 探索中 | Q01、Q06 | 2026-12-24 |
+| [出行准备流程](../specs/outing-preparation.md) | 探索中 | Q01、Q03、Q06 | 2026-12-24 |
