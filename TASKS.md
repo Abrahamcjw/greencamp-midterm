@@ -20,6 +20,31 @@
 | 来源 | 事项与依赖 | 去向及阶段 | 完成条件 | 规范进度 | 实现进度 | 检查结果 |
 | --- | --- | --- | --- | --- | --- | --- |
 
+## 开发任务
+
+2026-12-24 按现行产品定位划分开发任务。Q 编号记录待决定问题；T 编号记录开发工作。任务划分不改变既有业务决定，也不代表业务实现或发布已获授权。
+
+表中依赖表示进入正式实现前需要的前置成果。文档核对、原型检查及不受待定问题影响的准备工作可以并行。每个任务的范围、负责文档、完成条件见[开发计划](engineering/development-plan.md)。
+
+| 编号 | 任务 | 工作组 | 前置任务 | 来源或关联问题 | 规范进度 | 实现进度 | 检查结果 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [T01](engineering/development-plan.md#t01) | 产品参照与页面操作路径 | 准备 | 无 | Q01、Q06 | 待完善 | 未开始 | 未检查 |
+| [T02](engineering/development-plan.md#t02) | 来源代码与数据复用检查 | 准备 | 无 | Q05 | 待完善 | 未开始 | 未检查 |
+| [T03](engineering/development-plan.md#t03) | 技术方案与数据接口 | 准备 | T02 | Q02–Q06 | 待完善 | 未开始 | 未检查 |
+| [T04](engineering/development-plan.md#t04) | 独立工程与共享服务基础 | 基础 | T02、T03 | Q03、Q05 | 待完善 | 未开始 | 未检查 |
+| [T05](engineering/development-plan.md#t05) | 角色库与共创关系 | 基础 | T04 | 共创规格 | 待完善 | 未开始 | 未检查 |
+| [T06](engineering/development-plan.md#t06) | 地理数据与统一路线库 | 空间 | T04 | Q02、Q03 | 待完善 | 未开始 | 未检查 |
+| [T07](engineering/development-plan.md#t07) | 共用二维三维地图与 DEM | 空间 | T04、T06 | Q02 | 待完善 | 未开始 | 未检查 |
+| [T08](engineering/development-plan.md#t08) | 地图探索与专业路线预览 | 空间 | T01、T06、T07 | Q01、Q02、Q06 | 待完善 | 未开始 | 未检查 |
+| [T09](engineering/development-plan.md#t09) | 媒体存储、EXIF 与空间查询 | 记忆 | T04、T05、T06 | Q03、Q04 | 待完善 | 未开始 | 未检查 |
+| [T10](engineering/development-plan.md#t10) | 独立出行与成员安排 | 出行 | T01、T04、T05、T06 | Q03、Q06 | 待完善 | 未开始 | 未检查 |
+| [T11](engineering/development-plan.md#t11) | 装备产品、规格、库存与展示 | 出行 | T01、T04、T05、T09 | 装备规格 | 待完善 | 未开始 | 未检查 |
+| [T12](engineering/development-plan.md#t12) | 旅行前清单、备忘与采购 | 出行 | T08、T10、T11 | 出行及装备规格 | 待完善 | 未开始 | 未检查 |
+| [T13](engineering/development-plan.md#t13) | 共同记录与出行回顾 | 记忆 | T05、T08、T09、T10、T11 | Q03、Q04 | 待完善 | 未开始 | 未检查 |
+| [T14](engineering/development-plan.md#t14) | 独立图库与全局空间记忆 | 记忆 | T01、T07、T09、T13 | Q01、Q04 | 待完善 | 未开始 | 未检查 |
+| [T15](engineering/development-plan.md#t15) | 费用登记与集中结算 | 出行 | T10、T12 | 费用决定 | 待完善 | 未开始 | 未检查 |
+| [T16](engineering/development-plan.md#t16) | 旧资料迁移与全程验收 | 验收 | T08、T12、T13、T14、T15 | Q05、全部适用规格 | 待完善 | 未开始 | 未检查 |
+
 ## 回顾与恢复
 
 按日期记录主题、回顾链接、用户确认的调整和下次继续的位置。
@@ -29,3 +54,7 @@
 2026-12-24：独立项目按 BDG 初始化。产品范围见 [ADR 0001](adr/0001-product-scope.md)，前端参照见 [ADR 0002](adr/0002-frontend-reference.md)。
 
 **下一步**　核对 AllTrails 实际页面与操作路径，补充技术选型与复用检查。当前无业务代码、无测试结果、无部署。
+
+### 任务划分
+
+2026-12-24：建立 T01–T16，保留 Q01–Q06 及已有答复。工作分为准备、基础、空间、出行、记忆及验收。T01 和 T02 可并行开展。Q 编号只有在存在影响范围的未决选择时进入用户决策；常规资料核对和技术设计按协作规则执行。
