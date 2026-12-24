@@ -18,7 +18,3 @@
 [ADR 0010](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0010-unified-route-library.md) 允许无路线出行，[ADR 0011](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0011-route-first.md) 要求先选择路线。此差异留在 Q06。旧版实时定位、运动指标及导航相关规划须按新产品范围检查。保留专业路线信息与用户主动导入实走记录的既有能力，不增加专业导航要求。
 
 正式业务接口、表结构及数据迁移尚未实施。
-
-## 2026-12-24 新确认的出行准备流程
-
-[出行准备](outing-preparation.md) 优先于旧版行前规划流程。仅选择徒步活动时要求关联库内路线；其他活动按地点和时间登记，不要求路线。首页规则仍留 Q06。旧日期投票、集合、拼车、采购、模板复制、共享库存分配和装包确认等原有条目保留来源，是否及如何接入新流程另行核对，不自动增加创建步骤。
