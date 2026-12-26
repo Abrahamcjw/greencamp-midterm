@@ -7,12 +7,13 @@
 | 编号 | 问题 | 答复与出处 | 讨论状态 | 关联文档 |
 | --- | --- | --- | --- | --- |
 | Q01 | AllTrails 参照版本、设备、页面范围及操作路径核对 | 已明确创建出行中的徒步选线场景 | 探索中 | [筛选器选择](discovery/topics/trail-filters.md) |
-| Q01.01 | 创建首页是否填写地点，如何用地图筛选多个区域 | 用户提出地图视野、多选区和搜索定位，首屏布局待确认 | 探索中 | [多城与地图选区](discovery/topics/trail-filters.md) |
+| Q01.01 | 创建第一页及出行地区来源 | 用户确认方案 B，第一页取消地点，按各活动所选路线和地点自动汇总 | 已确认 | [ADR 0004](adr/0004-outing-location-summary.md) · [用户原话](discovery/topics/trail-filters.md) |
+| Q01.02 | 仅部分轨迹进入地图框时是否列出整条路线 | 比较整条在框内、起点在框内、部分经过三种判法，尚未决定 | 探索中 | [百丈岭探雪案例](discovery/topics/trail-filters.md) |
 | Q02 | 二维三维地图方案、状态共享、DEM 来源和覆盖方式 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q03 | 空间查询、媒体查询、出行正式数据模型及接口 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q04 | 媒体类型、缺失位置的媒体展示与关联规则 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q05 | 旧代码与旧资料复用、迁移范围及检查方法 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
-| Q06 | 出行的路线要求及首页规则 | 2026-12-26 用户确认含徒步须选已有路线，其他活动选地点。首页与入口位置待定 | 部分确认 | [ADR 0003](adr/0003-outing-route-requirement.md) · [出行案例](discovery/topics/outing-preparation.md) |
+| Q06 | 出行的路线要求及首页规则 | 2026-12-26 用户确认含徒步须选已有路线，其他活动选地点。产品首页与创建入口位置待定 | 部分确认 | [ADR 0003](adr/0003-outing-route-requirement.md) · [出行案例](discovery/topics/outing-preparation.md) |
 
 ## 后续事项
 
@@ -66,6 +67,6 @@
 
 ### 2026-12-26 记录出行流程，继续路线筛选器
 
-用户确认 Q06 的创建条件，详见[出行规范及验收场景](specs/outing-preparation.md)。Q06 首页部分保留。T01、T08、T10、T12 相关设计边界见[待核对事项](discovery/topics/outing-preparation.md)。本轮只更新文档，未实施、未验收、未发布。
+用户确认 Q06 的创建条件，详见[出行规范及验收场景](specs/outing-preparation.md)。Q06 产品首页部分保留。T01、T08、T10、T12 相关设计边界见[待核对事项](discovery/topics/outing-preparation.md)。本轮只更新文档，未实施、未验收、未发布。
 
-同日更新 [Q01.01](discovery/topics/trail-filters.md)。用户提出一次出行可能跨多个城市和区域。先讨论地图组件放在活动内，还是在创建第一页就提供可选范围。单地点优先排序尚未采纳，Q06 的徒步选线规则保持有效。
+同日用户在 [Q01.01](discovery/topics/trail-filters.md) 确认创建第一页取消地点，按各活动所选路线和地点自动汇总出行地区。见 [ADR 0004](adr/0004-outing-location-summary.md)。Q06 的徒步选线规则保持有效。下次从 Q01.02 继续讨论路线部分入框时的展示规则，暂未确定筛选算法。

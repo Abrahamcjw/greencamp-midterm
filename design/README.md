@@ -10,4 +10,4 @@
 
 [筛选器选择](../discovery/topics/trail-filters.md)：T01 从用户寻找预期旅行的过程开始。具体筛选条件与页面尚未确定。
 
-[出行创建、报名与准备](../specs/outing-preparation.md) 已明确活动模板、库内选线、共享规划、报名和分阶段准备。适配手机竖屏、横屏和电脑。路线选择器首屏和装备表头排列见[探索记录](../discovery/topics/outing-preparation.md)。讨论中的操作示意未接入正式服务。
+[出行创建、报名与准备](../specs/outing-preparation.md) 已明确活动模板、库内选线、共享规划、报名和分阶段准备。按 [ADR 0004](../adr/0004-outing-location-summary.md)，创建第一页只填名称、时间和活动类型。地区来自各活动所选路线和地点。适配手机竖屏、横屏和电脑。路线选择器首屏和装备表头排列见[探索记录](../discovery/topics/outing-preparation.md)。讨论中的操作示意未接入正式服务。

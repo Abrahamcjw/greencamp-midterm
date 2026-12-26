@@ -11,3 +11,4 @@
 | [0001 产品定位与范围](0001-product-scope.md) | Accepted | 项目范围 | 启动 |
 | [0002 前端产品参照](0002-frontend-reference.md) | Accepted | 前端设计 | Q01 |
 | [0003 按活动类型确定出行的路线要求](0003-outing-route-requirement.md) | Accepted | 出行创建与已有路线关联 | Q06（创建部分） |
+| [0004 根据各活动所选路线和地点汇总出行地区](0004-outing-location-summary.md) | Accepted | 创建首屏、出行地区来源 | Q01.01 |

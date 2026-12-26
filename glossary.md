@@ -17,3 +17,4 @@
 | [活动模板](specs/outing-preparation.md) | 由勾选的活动类型决定的一组填写项，一次出行可有多个模板 |
 | [时间转译](specs/outing-preparation.md) | 把各项活动的精确时间或大致时段整理成可排序的行程时间，保留近似程度和跨日关系 |
 | [装备主题](specs/outing-preparation.md) | 由活动类型带出的行前装备分组，实际选择由成员在个人页完成 |
+| [出行地区](adr/0004-outing-location-summary.md) | 系统根据本次各活动已选路线和地点自动汇总的地区，可有多个。地图筛选范围只用于寻找候选 |
