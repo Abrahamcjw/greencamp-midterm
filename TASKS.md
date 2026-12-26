@@ -68,7 +68,7 @@
 
 ### T01 开始：筛选器选择
 
-2026-12-24：用户指定从筛选器开始，以用户寻找心中预期旅行的完整过程为分析目标。已核对 AllTrails 官方筛选说明。具体筛选范围、结果对象和数据要求在[筛选器主题](discovery/topics/trail-filters.md)继续讨论。未确认新增功能，未实施代码。
+2026-12-24 用户指定从筛选器开始。已核对 AllTrails 官方筛选说明。早期对筛选目标的理解已按 12 月 26 日的[范围澄清](discovery/topics/outing-preparation.md#行前准备从哪里开始)修正。原讨论保留在[筛选器主题](discovery/topics/trail-filters.md)。未确认新增功能，未实施代码。
 
 ### 2026-12-26 记录出行流程，继续路线筛选器
 
@@ -79,3 +79,7 @@
 同日确认 [Q01.02](adr/0005-trail-pass-through.md) 保留短暂经过的路线、[Q01.03](adr/0006-trail-map-ranking.md) 地图默认排序、[Q01.04](adr/0007-trail-search-map-follow.md) 搜到明确目标后地图自动跟随，以及 [Q01.05](adr/0008-trail-search-overview.md) 多条搜索结果自动同屏，地图与卡片联动。旧库轨迹仅用于离线对照。
 
 同日确认 [Q01.06](adr/0009-trail-marker-clustering.md) 密集标记默认聚合，同起点展开轨迹并按编号联动卡片。下一项 [Q01.07](discovery/topics/trail-filters.md) 讨论搜索后手动拖动或缩放时的卡片和搜索词。无结果、多选区等细节仍待讨论。本轮只更新文档，未实施、未验收、未发布。
+
+### 2026-12-26 行前准备的起点
+
+按[用户澄清](discovery/topics/outing-preparation.md#行前准备从哪里开始)，从社团已经确定去哪玩开始梳理[行前准备](specs/outing-preparation.md)。不设计目的地推荐。Q01.01 至 Q01.06 保持有效。Q01.07 的手动拖动和缩放、Q06 的首页和入口位置仍未决定。本次仅澄清需求范围，不增加开发任务。
