@@ -18,7 +18,7 @@
 | Q03 | 空间查询、媒体查询、出行正式数据模型及接口 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q04 | 媒体类型、缺失位置的媒体展示与关联规则 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q05 | 旧代码与旧资料复用、迁移范围及检查方法 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
-| Q06 | 出行的路线要求及首页规则 | 2026-12-26 用户确认含徒步须选已有路线，其他活动选地点。产品首页与创建入口位置待定 | 部分确认 | [ADR 0003](adr/0003-outing-route-requirement.md) · [出行案例](discovery/topics/outing-preparation.md) |
+| Q06 | 出行的路线要求、创建入口及首页规则 | 2026-12-26 用户确认含徒步须选已有路线，其他活动选地点。创建出行只有一个入口，底栏展开、隐藏与横滑操作已确认。产品首页待定 | 部分确认 | [ADR 0003](adr/0003-outing-route-requirement.md) · [ADR 0010](adr/0010-outing-create-entry.md) · [出行案例](discovery/topics/outing-preparation.md) |
 
 ## 后续事项
 
@@ -83,3 +83,7 @@
 ### 2026-12-26 行前准备的起点
 
 按[用户澄清](discovery/topics/outing-preparation.md#行前准备从哪里开始)，从社团已经确定去哪玩开始梳理[行前准备](specs/outing-preparation.md)。不设计目的地推荐。Q01.01 至 Q01.06 保持有效。Q01.07 的手动拖动和缩放、Q06 的首页和入口位置仍未决定。本次仅澄清需求范围，不增加开发任务。
+
+### 2026-12-26 Q06 确认底栏新建出行
+
+唯一入口位于底栏「出行」的展开区域，见 [ADR 0010](adr/0010-outing-create-entry.md)。用户确认了[交互示意](design/README.md#q06-底栏新建出行)。T01、T10 尚未完成产品实现与验收。产品首页仍待定。下次从[徒步和露营的组合填写](discovery/topics/outing-preparation.md)继续。
