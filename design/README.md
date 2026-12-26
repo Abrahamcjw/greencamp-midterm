@@ -8,6 +8,8 @@
 
 ## 当前探索主题
 
-[筛选器选择](../discovery/topics/trail-filters.md) 沿用 AllTrails 对应场景。按 [ADR 0005](../adr/0005-trail-pass-through.md)，在创建出行的徒步选线中，短暂经过的路线在「途经本区」靠后展示，仍可打开详情并选用完整路线。默认排序见 [ADR 0006](../adr/0006-trail-map-ranking.md)。按 [ADR 0007](../adr/0007-trail-search-map-follow.md)，全库搜索明确命中时地图自动跟随。按 [ADR 0008](../adr/0008-trail-search-overview.md)，命中多条时自动展示完整范围和底部卡片。点卡片或单条路线标记查看全程，可返回全部结果，再回搜索前视野。返回保留最新勾选。密集标记的展示方式待定。
+[筛选器选择](../discovery/topics/trail-filters.md) 沿用 AllTrails 对应场景。按 [ADR 0005](../adr/0005-trail-pass-through.md)，在创建出行的徒步选线中，短暂经过的路线在「途经本区」靠后展示，仍可打开详情并选用完整路线。默认排序见 [ADR 0006](../adr/0006-trail-map-ranking.md)。按 [ADR 0007](../adr/0007-trail-search-map-follow.md)，全库搜索明确命中时地图自动跟随。按 [ADR 0008](../adr/0008-trail-search-overview.md)，命中多条时自动展示完整范围和底部卡片。点卡片或单条路线标记查看全程，可返回全部结果，再回搜索前视野。返回保留最新勾选。
+
+按 [ADR 0009](../adr/0009-trail-marker-clustering.md)，密集起点自动合并，数字代表路线条数。点数字放大并同步组内卡片。同起点时展开轨迹，使用与卡片一致的编号。组内查看单条路线后可逐级退回。搜索后手动拖动、缩放的处理见[待讨论事项](../discovery/topics/trail-filters.md)。
 
 [出行创建、报名与准备](../specs/outing-preparation.md) 已明确活动模板、库内选线、共享规划、报名和分阶段准备。按 [ADR 0004](../adr/0004-outing-location-summary.md)，创建第一页只填名称、时间和活动类型。地区来自各活动所选路线和地点。适配手机竖屏、横屏和电脑。路线选择器首屏和装备表头排列见[探索记录](../discovery/topics/outing-preparation.md)。讨论中的操作示意未接入正式服务。

@@ -16,3 +16,4 @@
 | [0006 徒步地图选线按框内占比排序](0006-trail-map-ranking.md) | Accepted | 创建出行时的徒步地图默认排序 | Q01.03 |
 | [0007 全库搜索命中目标路线后地图自动跟随](0007-trail-search-map-follow.md) | Accepted | 创建出行时的徒步搜索与跨区选择 | Q01.04 |
 | [0008 多条搜索结果自动同屏](0008-trail-search-overview.md) | Accepted | 创建出行时的徒步搜索结果总览与单条预览 | Q01.05 |
+| [0009 密集路线标记自动聚合与同起点展开](0009-trail-marker-clustering.md) | Accepted | 创建出行时的徒步路线标记、分组和预览 | Q01.06 |

@@ -16,6 +16,7 @@
 | [路线选择器](discovery/topics/trail-filters.md) | 创建出行时，从统一路线库检索、预览并选择已有徒步路线的页面 |
 | [途经本区](adr/0005-trail-pass-through.md) | 徒步地图选线中仍可找到、可选用的短暂经过路线。起点在框外本身不能说明路线仅短暂经过 |
 | [框内占比](adr/0006-trail-map-ranking.md) | 轨迹在选区内的累计里程除以整条轨迹里程，两者采用同一种距离算法。徒步地图默认优先展示占比更高的路线 |
+| [标记聚合（Marker Clustering）](adr/0009-trail-marker-clustering.md) | 徒步选线时，将屏幕上距离很近的路线起点合并显示。聚合数字表示路线条数，展开后的编号用来对应单条轨迹和卡片 |
 | [活动模板](specs/outing-preparation.md) | 由勾选的活动类型决定的一组填写项，一次出行可有多个模板 |
 | [时间转译](specs/outing-preparation.md) | 把各项活动的精确时间或大致时段整理成可排序的行程时间，保留近似程度和跨日关系 |
 | [装备主题](specs/outing-preparation.md) | 由活动类型带出的行前装备分组，实际选择由成员在个人页完成 |

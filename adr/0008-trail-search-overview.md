@@ -15,4 +15,4 @@
 
 ## 影响
 
-沿用 [ADR 0007](0007-trail-search-map-follow.md) 的全库搜索和跨区勾选规则。返回时保留最新选择。完整范围只由本次命中路线决定，已选但未命中的路线留在已选清单。见[出行规范与验收](../specs/outing-preparation.md)。标记密集时如何展示仍在讨论。
+沿用 [ADR 0007](0007-trail-search-map-follow.md) 的全库搜索和跨区勾选规则。返回时保留最新选择。完整范围只由本次命中路线决定，已选但未命中的路线留在已选清单。见[出行规范与验收](../specs/outing-preparation.md)。标记密集时的展示方式于 2026-12-26 由 [ADR 0009](0009-trail-marker-clustering.md) 补充。
