@@ -13,8 +13,8 @@
 | 回忆 | 多人补充、时间地点、关联角色与出行、详情间关联访问；减少重复登记 | [回忆](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/specs/memories.md) |
 | 图库 | 独立纯视觉浏览；进入详情查看记录及其他关系 | [前端参照](../adr/0002-frontend-reference.md) |
 
-## 需要核对的旧决定
+## 旧决定的适用范围
 
-[ADR 0010](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0010-unified-route-library.md) 允许无路线出行，[ADR 0011](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0011-route-first.md) 要求先选择路线。此差异留在 Q06。旧版实时定位、运动指标及导航相关规划须按新产品范围检查。保留专业路线信息与用户主动导入实走记录的既有能力，不增加专业导航要求。
+[ADR 0010](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0010-unified-route-library.md) 允许无路线出行，[ADR 0011](https://github.com/Abrahamcjw/greencamp-journal/blob/817bbb8267a5505ca61141bb025b413ecd958075/adr/0011-route-first.md) 要求先选择路线。中期创建时以 [ADR 0003](../adr/0003-outing-route-requirement.md) 为准。只要包含徒步就必须关联已有路线，其余活动选地点即可。Q06 的首页规则仍待定。创建后再报名、个人选装和汇总按[出行准备](outing-preparation.md)执行。旧版实时定位、运动指标及导航相关规划须按新产品范围检查。保留专业路线信息与用户主动导入实走记录的既有能力，不增加专业导航要求。
 
 正式业务接口、表结构及数据迁移尚未实施。

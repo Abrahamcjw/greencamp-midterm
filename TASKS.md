@@ -6,12 +6,13 @@
 
 | 编号 | 问题 | 答复与出处 | 讨论状态 | 关联文档 |
 | --- | --- | --- | --- | --- |
-| Q01 | AllTrails 参照版本、设备、页面范围及操作路径核对 | 从筛选器开始 | 探索中 | [筛选器选择](discovery/topics/trail-filters.md) |
+| Q01 | AllTrails 参照版本、设备、页面范围及操作路径核对 | 已明确创建出行中的徒步选线场景 | 探索中 | [筛选器选择](discovery/topics/trail-filters.md) |
+| Q01.01 | 出行地点如何影响选线首屏 | 待讨论 | 探索中 | [临安案例与候选方案](discovery/topics/trail-filters.md) |
 | Q02 | 二维三维地图方案、状态共享、DEM 来源和覆盖方式 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q03 | 空间查询、媒体查询、出行正式数据模型及接口 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q04 | 媒体类型、缺失位置的媒体展示与关联规则 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q05 | 旧代码与旧资料复用、迁移范围及检查方法 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
-| Q06 | 旧 ADR 0010 与 0011 对无路线出行及首页规则的差异 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
+| Q06 | 出行的路线要求及首页规则 | 2026-12-26 用户确认含徒步须选已有路线，其他活动选地点。首页与入口位置待定 | 部分确认 | [ADR 0003](adr/0003-outing-route-requirement.md) · [出行案例](discovery/topics/outing-preparation.md) |
 
 ## 后续事项
 
@@ -35,11 +36,11 @@
 | [T05](engineering/development-plan.md#t05) | 角色库与共创关系 | 基础 | T04 | 共创规格 | 待完善 | 未开始 | 未检查 |
 | [T06](engineering/development-plan.md#t06) | 地理数据与统一路线库 | 空间 | T04 | Q02、Q03 | 待完善 | 未开始 | 未检查 |
 | [T07](engineering/development-plan.md#t07) | 共用二维三维地图与 DEM | 空间 | T04、T06 | Q02 | 待完善 | 未开始 | 未检查 |
-| [T08](engineering/development-plan.md#t08) | 地图探索与专业路线预览 | 空间 | T01、T06、T07 | Q01、Q02、Q06 | 待完善 | 未开始 | 未检查 |
+| [T08](engineering/development-plan.md#t08) | 地图探索与专业路线预览 | 空间 | T01、T06、T07 | Q01、Q02、Q06 | [部分明确](specs/outing-preparation.md) | 未开始 | 未检查 |
 | [T09](engineering/development-plan.md#t09) | 媒体存储、EXIF 与空间查询 | 记忆 | T04、T05、T06 | Q03、Q04 | 待完善 | 未开始 | 未检查 |
-| [T10](engineering/development-plan.md#t10) | 独立出行与成员安排 | 出行 | T01、T04、T05、T06 | Q03、Q06 | 待完善 | 未开始 | 未检查 |
+| [T10](engineering/development-plan.md#t10) | 独立出行与成员安排 | 出行 | T01、T04、T05、T06 | Q03、Q06 | [部分明确](specs/outing-preparation.md) | 未开始 | 未检查 |
 | [T11](engineering/development-plan.md#t11) | 装备产品、规格、库存与展示 | 出行 | T01、T04、T05、T09 | 装备规格 | 待完善 | 未开始 | 未检查 |
-| [T12](engineering/development-plan.md#t12) | 旅行前清单、备忘与采购 | 出行 | T08、T10、T11 | 出行及装备规格 | 待完善 | 未开始 | 未检查 |
+| [T12](engineering/development-plan.md#t12) | 旅行前清单、备忘与采购 | 出行 | T08、T10、T11 | 出行及装备规格 | [部分明确](specs/outing-preparation.md) | 未开始 | 未检查 |
 | [T13](engineering/development-plan.md#t13) | 共同记录与出行回顾 | 记忆 | T05、T08、T09、T10、T11 | Q03、Q04 | 待完善 | 未开始 | 未检查 |
 | [T14](engineering/development-plan.md#t14) | 独立图库与全局空间记忆 | 记忆 | T01、T07、T09、T13 | Q01、Q04 | 待完善 | 未开始 | 未检查 |
 | [T15](engineering/development-plan.md#t15) | 费用登记与集中结算 | 出行 | T10、T12 | 费用决定 | 待完善 | 未开始 | 未检查 |
@@ -62,3 +63,9 @@
 ### T01 开始：筛选器选择
 
 2026-12-24：用户指定从筛选器开始，以用户寻找心中预期旅行的完整过程为分析目标。已核对 AllTrails 官方筛选说明。具体筛选范围、结果对象和数据要求在[筛选器主题](discovery/topics/trail-filters.md)继续讨论。未确认新增功能，未实施代码。
+
+### 2026-12-26 记录出行流程，继续路线筛选器
+
+用户确认 Q06 的创建条件，详见[出行规范及验收场景](specs/outing-preparation.md)。Q06 首页部分保留。T01、T08、T10、T12 相关设计边界见[待核对事项](discovery/topics/outing-preparation.md)。本轮只更新文档，未实施、未验收、未发布。
+
+下次从 [Q01.01](discovery/topics/trail-filters.md) 继续，先确定填写出行地点后打开路线选择器时显示哪些路线。
