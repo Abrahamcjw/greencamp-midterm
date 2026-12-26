@@ -8,7 +8,8 @@
 | --- | --- | --- | --- | --- |
 | Q01 | AllTrails 参照版本、设备、页面范围及操作路径核对 | 已明确创建出行中的徒步选线场景 | 探索中 | [筛选器选择](discovery/topics/trail-filters.md) |
 | Q01.01 | 创建第一页及出行地区来源 | 用户确认方案 B，第一页取消地点，按各活动所选路线和地点自动汇总 | 已确认 | [ADR 0004](adr/0004-outing-location-summary.md) · [用户原话](discovery/topics/trail-filters.md) |
-| Q01.02 | 仅部分轨迹进入地图框时是否列出整条路线 | 比较整条在框内、起点在框内、部分经过三种判法，尚未决定 | 探索中 | [百丈岭探雪案例](discovery/topics/trail-filters.md) |
+| Q01.02 | 仅部分轨迹进入地图框时是否列出整条路线 | 方案 B，短暂经过仍保留在「途经本区」，降低优先级，仍可选整条路线 | 已确认 | [ADR 0005](adr/0005-trail-pass-through.md) · [用户原话](discovery/topics/trail-filters.md) |
+| Q01.03 | 地图选线中起点和框内占比冲突时如何排 | 同一选区中，一条起点在内却只走约 100 米，另一条起点在外却有 90% 在内。默认排序及同分规则待定 | 探索中 | [临安两条路线对照](discovery/topics/trail-filters.md) |
 | Q02 | 二维三维地图方案、状态共享、DEM 来源和覆盖方式 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q03 | 空间查询、媒体查询、出行正式数据模型及接口 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
 | Q04 | 媒体类型、缺失位置的媒体展示与关联规则 |  | 待确认 | [启动时的需求](discovery/topics/start.md) |
@@ -35,7 +36,7 @@
 | [T03](engineering/development-plan.md#t03) | 技术方案与数据接口 | 准备 | T02 | Q02–Q06 | 待完善 | 未开始 | 未检查 |
 | [T04](engineering/development-plan.md#t04) | 独立工程与共享服务基础 | 基础 | T02、T03 | Q03、Q05 | 待完善 | 未开始 | 未检查 |
 | [T05](engineering/development-plan.md#t05) | 角色库与共创关系 | 基础 | T04 | 共创规格 | 待完善 | 未开始 | 未检查 |
-| [T06](engineering/development-plan.md#t06) | 地理数据与统一路线库 | 空间 | T04 | Q02、Q03 | 待完善 | 未开始 | 未检查 |
+| [T06](engineering/development-plan.md#t06) | 地理数据与统一路线库 | 空间 | T04 | Q01.02、Q02、Q03 | [部分明确](specs/outing-preparation.md) | 未开始 | 未检查 |
 | [T07](engineering/development-plan.md#t07) | 共用二维三维地图与 DEM | 空间 | T04、T06 | Q02 | 待完善 | 未开始 | 未检查 |
 | [T08](engineering/development-plan.md#t08) | 地图探索与专业路线预览 | 空间 | T01、T06、T07 | Q01、Q02、Q06 | [部分明确](specs/outing-preparation.md) | 未开始 | 未检查 |
 | [T09](engineering/development-plan.md#t09) | 媒体存储、EXIF 与空间查询 | 记忆 | T04、T05、T06 | Q03、Q04 | 待完善 | 未开始 | 未检查 |
@@ -69,4 +70,6 @@
 
 用户确认 Q06 的创建条件，详见[出行规范及验收场景](specs/outing-preparation.md)。Q06 产品首页部分保留。T01、T08、T10、T12 相关设计边界见[待核对事项](discovery/topics/outing-preparation.md)。本轮只更新文档，未实施、未验收、未发布。
 
-同日用户在 [Q01.01](discovery/topics/trail-filters.md) 确认创建第一页取消地点，按各活动所选路线和地点自动汇总出行地区。见 [ADR 0004](adr/0004-outing-location-summary.md)。Q06 的徒步选线规则保持有效。下次从 Q01.02 继续讨论路线部分入框时的展示规则，暂未确定筛选算法。
+同日用户在 [Q01.01](discovery/topics/trail-filters.md) 确认创建第一页取消地点，按各活动所选路线和地点自动汇总出行地区。见 [ADR 0004](adr/0004-outing-location-summary.md)。Q06 的徒步选线规则保持有效。
+
+同日确认 [Q01.02](adr/0005-trail-pass-through.md)，短暂经过仍可见、可选，排位降低。接续 [Q01.03](discovery/topics/trail-filters.md) 讨论默认排序。旧库轨迹仅用于离线对照，未实施、未验收、未发布。
