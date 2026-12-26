@@ -14,3 +14,4 @@
 | [0004 根据各活动所选路线和地点汇总出行地区](0004-outing-location-summary.md) | Accepted | 创建首屏、出行地区来源 | Q01.01 |
 | [0005 保留短暂经过选区的路线](0005-trail-pass-through.md) | Accepted | 创建出行时的徒步地图筛选 | Q01.02 |
 | [0006 徒步地图选线按框内占比排序](0006-trail-map-ranking.md) | Accepted | 创建出行时的徒步地图默认排序 | Q01.03 |
+| [0007 全库搜索命中目标路线后地图自动跟随](0007-trail-search-map-follow.md) | Accepted | 创建出行时的徒步搜索与跨区选择 | Q01.04 |
